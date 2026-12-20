@@ -2,7 +2,7 @@
 const profileRefs={
   university:{text:'University of Pennsylvania',href:'https://www.upenn.edu/'},
   school:{text:'Stuart Weitzman School of Design',href:'https://www.design.upenn.edu/'},
-  degree:{text:'Computer Science',href:'https://www.cis.upenn.edu/computer-science-bse/'},
+  degree:{text:'Digital Media Design',href:'https://catalog.upenn.edu/undergraduate/programs/digital-media-design-bse/'},
   software:{text:'software engineer',href:'#software'},
   games:{text:'game developer',href:'https://www.ma-xiao-yuan.com/home'},
   photography:{text:'photographer',href:'#gallery'},
@@ -12,7 +12,7 @@ const profileRefs={
 const biographyLines=[
   ['I’m a ',profileRefs.software,','],
   [profileRefs.games,', and ',profileRefs.photography,'.'],
-  ['I study computer science at the'],
+  ['I study Digital Media Design at the'],
   [profileRefs.university,'.'],
   ['I build full-stack applications and'],
   ['create real-time 3D scenes.']
@@ -23,7 +23,7 @@ const profileWall = [
   {label:'About', title:'Xiaoyuan (Jimmy) Ma',
     notes:[
       ['About me',biographyLines.flatMap((row,i)=>i?[' ',...row]:row)],
-      ['Education',['Bachelor of Science in ',profileRefs.degree,', ',profileRefs.university,'. Expected 2029.']],
+      ['Education',['Bachelor of Science in Engineering in ',profileRefs.degree,', ',profileRefs.university,'. Expected 2029.']],
       ['Currently seeking','Internships in software engineering and game development.']
     ]},
   {label:'Work experience', title:'Research Assistant',
